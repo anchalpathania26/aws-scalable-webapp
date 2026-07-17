@@ -1,39 +1,47 @@
 # 🚀 AWS Scalable Web Application
 
-> A highly available, fault-tolerant, and auto-scaling 3-tier web application deployed on AWS using industry best practices.
+> A production-style, highly available, auto-scaling 3-tier web application deployed on Amazon Web Services (AWS) following cloud architecture best practices.
 
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws)
 ![EC2](https://img.shields.io/badge/EC2-Compute-blue)
 ![RDS](https://img.shields.io/badge/RDS-MySQL-green)
-![ALB](https://img.shields.io/badge/Application_Load_Balancer-red)
-![Auto Scaling](https://img.shields.io/badge/Auto-Scaling-success)
+![ALB](https://img.shields.io/badge/Application%20Load%20Balancer-Red)
+![Auto Scaling](https://img.shields.io/badge/Auto%20Scaling-Enabled-success)
 
 ---
 
-## 📖 Project Overview
+# 📖 Project Overview
 
-This project demonstrates the deployment of a **production-style scalable web application** on Amazon Web Services (AWS).
+This project demonstrates the deployment of a **highly available, scalable, and secure web application** on **Amazon Web Services (AWS)**.
 
-The architecture follows a **3-tier design** consisting of:
+The application is deployed using a **3-tier architecture**, where incoming traffic is distributed through an **Application Load Balancer (ALB)** to EC2 instances managed by an **Auto Scaling Group**, while application data is securely stored in **Amazon RDS MySQL**.
 
-- 🌐 Presentation Layer (Application Load Balancer)
-- ⚙️ Application Layer (EC2 Auto Scaling Group)
-- 🗄️ Database Layer (Amazon RDS MySQL)
-
-The infrastructure is designed to provide:
+The project focuses on cloud architecture principles including:
 
 - High Availability
-- Automatic Scaling
-- Load Balancing
-- Secure Database Connectivity
-- Secrets Management
+- Scalability
 - Fault Tolerance
+- Secure Networking
+- Cost Optimization
+- Infrastructure Best Practices
 
-This project was completed as part of the **AWS Academy Cloud Foundations / Cloud Architecting Capstone Project**.
+This project was completed as part of the **AWS Academy Cloud Architecting Capstone**.
 
 ---
 
-# 🏗️ Architecture
+# 🌐 Application Preview
+
+The application is successfully deployed on AWS and accessible through an **Application Load Balancer**.
+
+> **Replace the screenshot below with your application's homepage screenshot.**
+
+![Application Homepage](screenshots/application-home.png)
+
+---
+
+# 🏗️ Solution Architecture
+
+The application follows a classic **3-tier cloud architecture**.
 
 ```
                 Internet
@@ -41,66 +49,65 @@ This project was completed as part of the **AWS Academy Cloud Foundations / Clou
                     ▼
         Application Load Balancer
                     │
-         ┌──────────┴──────────┐
-         │                     │
-      EC2 Instance         EC2 Instance
-         │                     │
-         └──────────┬──────────┘
+      ┌─────────────┴─────────────┐
+      │                           │
+   EC2 Instance               EC2 Instance
+      │                           │
+      └─────────────┬─────────────┘
                     │
-              Auto Scaling Group
+            Auto Scaling Group
                     │
                     ▼
-              Amazon RDS MySQL
+             Amazon RDS MySQL
 ```
 
-Detailed architecture diagram:
+📄 Detailed architecture documentation is available in:
 
-📄 `docs/Architektur.pdf`
+- `docs/Architektur.pdf`
 
 ---
 
 # ☁️ AWS Services Used
 
-- Amazon EC2
-- Amazon RDS (MySQL)
-- Application Load Balancer (ALB)
-- Auto Scaling Group
-- Launch Template
-- Security Groups
-- AWS Secrets Manager
-- Amazon VPC
+| Service | Purpose |
+|----------|----------|
+| Amazon EC2 | Hosts the web application |
+| Application Load Balancer | Distributes incoming traffic |
+| Auto Scaling Group | Automatically scales EC2 instances |
+| Amazon RDS MySQL | Managed relational database |
+| AWS Secrets Manager | Secure database credentials |
+| Amazon VPC | Network isolation |
+| Security Groups | Network security |
+| Launch Template | EC2 configuration |
 
 ---
 
-# ✨ Features
+# ✨ Key Features
 
-✅ Highly Available Architecture
-
-✅ Automatic Horizontal Scaling
-
-✅ Load Balanced Traffic
-
-✅ Secure Database Access
-
-✅ Secrets stored in AWS Secrets Manager
-
-✅ MySQL Backend
-
-✅ Fault Tolerant Infrastructure
+- Highly Available Architecture
+- Auto Scaling based on demand
+- Load Balanced Web Traffic
+- Secure Database Connectivity
+- Secrets stored in AWS Secrets Manager
+- Managed MySQL Database
+- Fault Tolerant Infrastructure
+- Production-style AWS Deployment
 
 ---
 
 # 📂 Repository Structure
 
 ```
-aws-scalable-webapp
+aws-scalable-webapp/
 │
-├── docs
+├── docs/
 │   ├── Architektur.pdf
 │   ├── pricing.pdf
 │   └── Cloud Computing - Project Plan Presentation.pdf
 │
-├── screenshots
+├── screenshots/
+│   ├── application-home.png
+│   ├── StudentRecordsVPC.png
 │   ├── alb.png
 │   ├── app-working.png
 │   ├── asg-healthy.png
@@ -109,8 +116,7 @@ aws-scalable-webapp
 │   ├── Mydbsecret.png
 │   ├── rds-data.png
 │   ├── rds-database.png
-│   ├── Security Groups.png
-│   ├── StudentRecordsVPC.png
+│   ├── security-groups.png
 │   └── target-group.png
 │
 └── README.md
@@ -120,7 +126,13 @@ aws-scalable-webapp
 
 # 📸 Infrastructure Screenshots
 
-## VPC
+## 🌐 Application
+
+![Application](screenshots/application-home.png)
+
+---
+
+## Amazon VPC
 
 ![VPC](screenshots/StudentRecordsVPC.png)
 
@@ -134,13 +146,13 @@ aws-scalable-webapp
 
 ## Auto Scaling Group
 
-![ASG](screenshots/asg-healthy.png)
+![Auto Scaling](screenshots/asg-healthy.png)
 
 ---
 
-## EC2 Instances
+## Running EC2 Instances
 
-![EC2](screenshots/instances.png)
+![Instances](screenshots/instances.png)
 
 ---
 
@@ -150,91 +162,116 @@ aws-scalable-webapp
 
 ---
 
-## RDS Database
+## AWS Secrets Manager
+
+![Secrets Manager](screenshots/Mydbsecret.png)
+
+---
+
+## Amazon RDS Database
 
 ![RDS](screenshots/rds-database.png)
 
 ---
 
+## Database Records
+
+![Database](screenshots/rds-data.png)
+
+---
+
 ## Security Groups
 
-![Security Groups](screenshots/Security%20Groups%20.png)
+![Security Groups](screenshots/security-groups.png)
+
+---
+
+## Target Group
+
+![Target Group](screenshots/target-group.png)
 
 ---
 
 # 🔐 Security
 
-- Private database deployment
-- Restricted Security Groups
-- Database credentials stored securely in AWS Secrets Manager
-- Controlled inbound and outbound traffic
-- Load Balancer as the only public entry point
+The infrastructure follows AWS security best practices.
+
+- Private MySQL database
+- Security Groups controlling inbound and outbound traffic
+- Database credentials stored in AWS Secrets Manager
+- Public access only through the Application Load Balancer
+- Network isolation using Amazon VPC
 
 ---
 
-# 📊 Scalability
+# 📈 Scalability & High Availability
 
-The application automatically:
+The application is designed to automatically adapt to changing workloads.
 
-- Launches new EC2 instances during high traffic
-- Removes unused instances during low traffic
-- Distributes incoming traffic using ALB
-- Maintains high availability across the infrastructure
+Features include:
+
+- Automatic instance provisioning
+- Automatic instance termination
+- Health checks using Application Load Balancer
+- Traffic distribution across healthy EC2 instances
+- Improved availability and resilience
 
 ---
 
 # 💰 Cost Optimization
 
-The project incorporates AWS cost optimization practices:
+The architecture minimizes unnecessary cloud costs by using:
 
-- Auto Scaling to avoid over-provisioning
-- Managed RDS service
+- Auto Scaling to reduce idle resources
+- Managed database service (Amazon RDS)
 - Elastic Load Balancer
-- Instance termination during low utilization
+- AWS Academy Lab environment
 
-Pricing details are available in:
+Detailed pricing estimation is available in:
 
 📄 `docs/pricing.pdf`
 
 ---
 
-# 📚 Documentation
+# 📚 Project Documentation
 
-Project documentation:
+Additional project documentation is available in the **docs** folder.
 
-- 📄 Architecture Design
-- 📄 Cost Estimation
-- 📄 Project Presentation
+Included documents:
 
-Available inside the **docs** folder.
+- Architecture Design
+- Project Presentation
+- Pricing Estimation
 
 ---
 
 # 🎯 Learning Outcomes
 
-Through this project I gained practical experience in:
+This project provided hands-on experience with:
 
-- Designing scalable AWS architectures
+- Designing scalable cloud architectures
 - Deploying EC2 instances
 - Configuring Auto Scaling Groups
-- Creating Application Load Balancers
-- Managing Amazon RDS
+- Building Application Load Balancers
+- Managing Amazon RDS MySQL
 - Implementing AWS Secrets Manager
 - Configuring Security Groups
-- Designing secure VPC networking
-- Building production-ready cloud infrastructure
+- Working with Amazon VPC
+- Deploying production-style cloud infrastructure
 
 ---
 
-# 🛠️ Tech Stack
+# 🛠️ Technology Stack
 
-- AWS EC2
+- Amazon EC2
 - Amazon RDS MySQL
 - Application Load Balancer
 - Auto Scaling
 - AWS Secrets Manager
 - Amazon VPC
 - Security Groups
+- Git
+- GitHub
 
 ---
 
@@ -242,10 +279,10 @@ Through this project I gained practical experience in:
 
 **Anchal Pathania**
 
-Cloud & Data Engineering Enthusiast
+Cloud | Data Engineering | AWS Enthusiast
 
-GitHub: https://github.com/anchalpathania26
+GitHub: **https://github.com/anchalpathania26**
 
 ---
 
-⭐ If you found this project interesting, feel free to star the repository.
+## ⭐ If you found this project useful, feel free to star the repository!
