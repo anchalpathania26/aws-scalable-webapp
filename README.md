@@ -35,7 +35,7 @@ The application is successfully deployed on AWS and accessible through an **Appl
 
 > **Replace the screenshot below with your application's homepage screenshot.**
 
-![Application Homepage](screenshots/application-home.png)
+![Application Homepage](screenshots/app-working.png)
 
 ---
 
